@@ -1,0 +1,114 @@
+.root{
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #F5F7FA;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar{
+    -fx-background-color: #2C3E50;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo{
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+/* =========================
+   TITLES
+========================= */
+
+.title{
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2C3E50;
+}
+
+.section-title{
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34495E;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.sidebar-button{
+    -fx-background-color: #34495E;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8px;
+    -fx-pref-height: 40px;
+    -fx-cursor: hand;
+}
+
+.sidebar-button:hover{
+    -fx-background-color: #3E5871;
+}
+
+.admit-button{
+    -fx-background-color: #27AE60;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-pref-height: 40px;
+    -fx-cursor: hand;
+}
+
+.admit-button:hover{
+    -fx-background-color: #219150;
+}
+
+/* =========================
+   TEXTFIELDS
+========================= */
+
+.text-field{
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-padding: 10px;
+    -fx-font-size: 14px;
+    -fx-border-color: #D6DBDF;
+}
+
+.text-field:focused{
+    -fx-border-color: #3498DB;
+}
+
+/* =========================
+   COMBOBOX
+========================= */
+
+.combo-box{
+    -fx-background-radius: 8px;
+    -fx-font-size: 14px;
+}
+
+/* =========================
+   TEXTAREA
+========================= */
+
+.text-area{
+    -fx-font-size: 14px;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.top-bar{
+    -fx-background-color: white;
+    -fx-border-color: #D5D8DC;
+    -fx-border-width: 0 0 1 0;
+}

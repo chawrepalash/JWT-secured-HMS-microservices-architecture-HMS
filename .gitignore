@@ -1,4 +1,31 @@
+# Maven / Java build outputs
 target/
+out/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Windows / native executables & archives
+*.exe
+*.zip
+
+# IDE & editor files
 .idea/
 *.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Environment & secrets
 .env
+.env.*
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
